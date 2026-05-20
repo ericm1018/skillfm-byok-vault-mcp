@@ -11,8 +11,11 @@
     "access": "public"
   },
   "files": [
+    "assets",
     "bin",
     "docs",
+    "glama.json",
+    "llms-install.md",
     "README.md",
     "PRIVACY.md",
     "SECURITY.md",
