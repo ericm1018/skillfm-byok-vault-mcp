@@ -1,0 +1,48 @@
+{
+  "name": "@skillfm/byok-vault-mcp",
+  "version": "0.1.0",
+  "mcpName": "io.github.ericm1018/skillfm-byok-vault-api-key-provider-usage",
+  "description": "SkillFM gateway MCP for BYOK vault guidance, provider API key setup, and usage visibility.",
+  "type": "module",
+  "bin": {
+    "skillfm-byok-vault-mcp": "bin/skillfm-byok-vault-mcp.js"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "bin",
+    "docs",
+    "README.md",
+    "PRIVACY.md",
+    "SECURITY.md",
+    "server.json"
+  ],
+  "scripts": {
+    "smoke": "node ./bin/skillfm-byok-vault-mcp.js --help"
+  },
+  "keywords": [
+    "skillfm",
+    "mcp",
+    "byok",
+    "vault",
+    "api-key",
+    "provider-usage",
+    "openai-usage",
+    "anthropic-usage",
+    "local-vault",
+    "credential"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ericm1018/skillfm-byok-vault-mcp.git"
+  },
+  "homepage": "https://skillfm.ai",
+  "bugs": {
+    "url": "https://github.com/ericm1018/skillfm-byok-vault-mcp/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
